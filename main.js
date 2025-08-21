@@ -25,9 +25,38 @@ const oneToMany = [1,true, "3"];
 //     console.log(oneToMany[i]);
 // }
 
-oneToMany.sort().reverse();
+// oneToMany.sort().reverse();
 
-for(let one of oneToMany)
+// for(let one of oneToMany)
+// {
+//     console.log(one);
+// }
+
+//bài tập
+
+// Tạo mảng fruits = ["apple", "banana", "orange"].
+// Thêm "mango" vào cuối mảng.
+// Xóa phần tử đầu tiên của mảng.
+// In ra độ dài mảng.
+const fruits = ["apple",'banana', 'orange'];
+fruits.push('mango');
+fruits.shift();
+console.log(fruits);
+console.log(fruits.length);
+
+// Tạo mảng số [1, 2, 3, 4, 5].
+// In ra tổng các số trong mảng (dùng for).
+const numbers = [1,2,3,4,5];
+let sum = 0;
+for(let number of numbers)
 {
-    console.log(one);
+    sum+=number;    
 }
+console.log(sum);
+// Tạo một mảng mới chứa bình phương của từng số (chưa dùng function, chỉ dùng vòng lặp).
+const newArray = [];
+for(let num of numbers)
+{
+    newArray.push(num**2);
+}
+console.log(newArray);
